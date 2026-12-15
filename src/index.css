@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  color: #222;
+}
+.header {
+  background : #1f3a5f;
+  color:white;
+  padding: 12px 24px;
+
+}
+
+.header h1 {
+  margin: 0 0 10px 0;
+  font-size: 22px;
+}
+
+.menu a {
+  color:#cfe0f5;
+  margin-right:18px;
+  text-decoration:none;
+}
+
+.menu a.active {
+  color: #ffd166;
+font-weight: bold;
+border-bottom: 2px solid #ffd166;
+}
+
+.content {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background: #eaeaea;
+}
+
+input,
+select {
+  padding: 6px;
+  margin: 4px 8px 4px 0;
+}
+
+button {
+  padding: 6px 12px;
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+.message-ok {
+  padding: 8px;
+  color: #14632c;
+  background: #e2f6e8;
+  border: 1px solid #9ad4ac;
+}
+
+.message-error {
+  padding: 8px;
+  color: #8a1c1c;
+  background: #fde7e7;
+  border: 1px solid #e3a3a3;
+}
